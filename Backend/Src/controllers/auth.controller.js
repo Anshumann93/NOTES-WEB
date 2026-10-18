@@ -73,7 +73,7 @@ const getCurrentUser = asyncHandler(async (req, res) => {
     new ApiResponse(200, req.user, 'Current user fetched successfully')
   );
 });
-
+  
 module.exports = {
   registerUser,
   loginUser,

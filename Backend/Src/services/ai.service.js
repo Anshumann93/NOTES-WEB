@@ -309,7 +309,7 @@ const studyShellSchema = {
       type: Type.OBJECT,
       properties: {
         centralTopic: { type: Type.STRING, description: 'The core title node displayed in the center' },
-        nodes: {
+        nodes:{
           type: Type.ARRAY,
           items: {
             type: Type.OBJECT,
@@ -339,7 +339,7 @@ const studyShellSchema = {
     flowchart: {
       type: Type.OBJECT,
       properties: {
-        workflowTitle: { type: Type.STRING, description: 'Title of the process or architectural workflow' },
+        workflowTitle: { type: Type.STRING, description: 'Title of the process or architectural workflow'},
         nodes: {
           type: Type.ARRAY,
           items: {
