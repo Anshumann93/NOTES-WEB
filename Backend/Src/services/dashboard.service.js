@@ -10,7 +10,7 @@ class DashboardService {
       { $match: { user: userObjectId, isTrash: false } },
       {
         $facet: {
-          // General Counts
+        // General Counts
           counts: [
             {
               $group: {

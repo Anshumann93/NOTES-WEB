@@ -7,9 +7,9 @@ export default function Dashboard() {
   const [stats, setStats] = useState(null);
   const [historyFilter, setHistoryFilter] = useState('all');
   const [historySearch, setHistorySearch] = useState('');
-
+  
   useEffect(() => {
-    NotesService.getDashboardStats().then(s => setStats(s));
+  NotesService.getDashboardStats().then(s => setStats(s));
   }, [notes]);
 
   const filteredHistory = notes.filter(note => {
@@ -254,5 +254,5 @@ export default function Dashboard() {
         </div>
       </div>
     </div>
-  );
+   );
 }

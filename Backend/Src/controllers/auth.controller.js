@@ -6,7 +6,7 @@ const ApiError = require('../utils/ApiError');
 const cookieOptions = {
   httpOnly: true,
   secure: process.env.NODE_ENV === 'production',
-  sameSite: 'strict'
+  sameSite: 'strict' 
 };
 
 const registerUser = asyncHandler(async (req, res) => {
